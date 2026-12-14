@@ -57,9 +57,9 @@
 
 ### 🧩 Core Algorithmic Topics
 
-* **Number Theory & Bases:** Prime testing ($O(\sqrt{n})$), prime factorization, Euclidean algorithm (`GCD`), base conversions ($2\text{–}16$), digit manipulation.
-* **Sequences & 1D Arrays:** Fibonacci sequence generators, sliding window technique, longest contiguous increasing/geometric subsequences.
-* **2D Matrices & Grids:** Row/column traversal (`T[w][k]`), 8-neighbor boundary checks, chessboard movement patterns.
+* **Number Theory & Bases:** Prime testing (O(√n)), prime factorization, Euclidean algorithm (GCD), base conversions (2–16), digit manipulation.
+* **Sequences & 1D Arrays:** Fibonacci sequence generators, sliding window technique, longest contiguous increasing & geometric subsequences.
+* **2D Matrices & Grids:** Row & column traversal (T[w][k]), 8-neighbor boundary checks, chessboard movement patterns.
 * **Recursion & Backtracking:** Subset generation, balance scale problems, recursive number partitioning.
 
 ---
