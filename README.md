@@ -74,6 +74,6 @@
 
 <br /><br />
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=4500&pause=2000&color=8B949E&center=true&vCenter=true&width=880&lines=%22Most+people+don't+want+to+be+alone.+They+just+don't+know+how+to+be+anything+else.%22+%E2%80%94+Elliot+Alderson" alt="Quote" />
 
 </div>
