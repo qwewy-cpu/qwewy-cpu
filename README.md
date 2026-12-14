@@ -1,13 +1,13 @@
 <div align="center">
 
   <a href="https://github.com/qwewy-cpu">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+%40qwewy-cpu+%F0%9F%91%8B;Computer+Science+%40+AGH+University;Algorithms+%26+Data+Structures+in+Python" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=780&lines=Hi%2C+I'm+%40qwewy-cpu+%F0%9F%91%8B;Computer+Science+%40+AGH+University+of+Science+and+Technology;Algorithms%2C+UNIX+%26+Python" alt="Typing SVG" />
   </a>
 
   <p>
     <img src="https://komarev.com/ghpvc/?username=qwewy-cpu&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
-    <img src="https://img.shields.io/badge/Focus-Algorithms%20%26%20Python-58A6FF?style=flat-square" alt="Focus" />
-    <img src="https://img.shields.io/badge/University-AGH-A81D33?style=flat-square" alt="University" />
+    <img src="https://img.shields.io/badge/Faculty-Computer%20Science-58A6FF?style=flat-square" alt="Faculty" />
+    <img src="https://img.shields.io/badge/AGH%20University%20of%20Science%20and%20Technology-A81D33?style=flat-square" alt="University" />
   </p>
 
 </div>
@@ -21,27 +21,37 @@
     <td width="55%" valign="top">
       <h4>🎓 Education & Goals</h4>
       <ul>
-        <li>🏛️ <b>Computer Science</b> student @ <b>AGH University of Krakow</b></li>
-        <li>🧠 Strengthening algorithmic thinking and problem-solving skills from scratch</li>
+        <li>🏛️ <b>Computer Science</b> (B.Eng.) @ <b>AGH University of Science and Technology in Krakow</b> — Faculty of Computer Science</li>
+        <li>🧠 Building a strong foundation in algorithms, mathematics, and UNIX environments</li>
         <li>⚡ Writing clean, efficient, and readable code in <b>Python</b></li>
-        <li>🎯 Exploring core computer science fundamentals & data structures</li>
       </ul>
     </td>
     <td width="45%" valign="top">
       <h4>🛠️ Tech Stack & Tools</h4>
       <p>
         <img src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/UNIX%20%2F%20Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="UNIX / Linux" />
         <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
         <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
       </p>
       <h4>📌 Areas of Interest</h4>
       <p>
         <img src="https://img.shields.io/badge/Algorithms-238636?style=for-the-badge" alt="Algorithms" />
-        <img src="https://img.shields.io/badge/Data%20Structures-1f6feb?style=for-the-badge" alt="Data Structures" />
+        <img src="https://img.shields.io/badge/UNIX%20Systems-1f6feb?style=for-the-badge" alt="UNIX Systems" />
       </p>
     </td>
   </tr>
 </table>
+
+---
+
+### 📚 Current University Coursework (1st Semester)
+
+* 💻 **Introduction to Computer Science:** Algorithmic thinking, data representation (U1/U2, floating-point), Huffman coding, RPN, and structured programming in **Python**.
+* 🐧 **Introduction to UNIX:** Command-line environment, file systems, permissions, shell scripting, and system tools.
+* 📐 **Mathematical Analysis 1 & Linear Algebra:** Limits, derivatives, integrals, matrices, vector spaces, and systems of linear equations.
+* 🧩 **Mathematical Logic:** Propositional and predicate calculus, proof techniques, and set theory fundamentals.
+* 🛡️ **Digital Hygiene:** Information security awareness and healthy digital workflows.
 
 ---
 
