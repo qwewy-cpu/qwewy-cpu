@@ -69,6 +69,8 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3500&pause=1500&color=00F3FF&center=true&vCenter=true&width=650&lines=%5B+%E2%9C%93+%5D+System+status%3A+online;%5B+%E2%9C%93+%5D+Focus%3A+Algorithms+%7C+Linux+%7C+Cybersecurity;%5B+%E2%9C%93+%5D+Environment%3A+AGH+UST" alt="Terminal Status" />
 <br /><br />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=4500&pause=2000&color=8B949E&center=true&vCenter=true&width=880&lines=%22Most+people+don't+want+to+be+alone.+They+just+don't+know+how+to+be+anything+else.%22+%E2%80%94+Elliot+Alderson" alt="Quote" />
+> *"Most people don't want to be alone. They just don't know how to be anything else."* — Elliot Alderson
 
+<p> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=4500&pause=2000&color=8B949E&center=true&vCenter=true&width=880&lines=%22Most+people+don't+want+to+be+alone.+They+just+don't+know+how+to+be+anything+else.%22+%E2%80%94+Elliot+Alderson" alt="Quote" />
+</p>
 </div>
